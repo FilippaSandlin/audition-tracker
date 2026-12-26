@@ -1,0 +1,151 @@
+:root {
+    color-scheme: dark;
+    --bg: #10201b;
+    --card: #172b24;
+    --ink: #ece5d3;
+    --mute: #aab5a6;
+    --line: #46574a;
+    --gold: #cbb079;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--bg);
+}
+
+body {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+    color: var(--ink);
+    font: 1.12rem/1.6 "EB Garamond", serif;
+}
+
+header {
+    text-align: center;
+}
+
+header svg {
+    width: 90px;
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1.5;
+}
+.sunflower use {
+    fill: #e6b43c;
+}
+
+.sunflower .center {
+    fill: #4a3320;
+}
+
+h1, h2, h3 {
+    font-family: "Petit Formal Script", cursive;
+    font-weight: 400;
+    color: var(--gold);
+}
+
+h3 {
+    color: var(--ink);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
+}
+
+button, input, select, textarea {
+    font: inherit;
+    color: inherit;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: .35rem .9rem;
+}
+
+button {
+    cursor: pointer;
+    margin: .25rem .25rem .25rem 0;
+}
+
+button:hover {
+    border-color: var(--gold);
+}
+
+nav button {
+    background: none;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    color: var(--gold);
+}
+
+nav button[aria-pressed="true"] {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+form button, [data-action="submit"] {
+    background: var(--gold);
+    color: var(--bg);
+}
+
+label {
+    display: block;
+    margin: 1rem 0;
+}
+
+label input, label select, label textarea {
+    display: block;
+    width: 100%;
+}
+
+summary {
+    cursor: pointer;
+    color: var(--gold);
+}
+
+button[data-sure] {
+    border-color: #f0a58f;
+    color: #f0a58f;
+}
+
+body {
+    max-width: 52rem;
+}
+article {
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .25rem 1.5rem;
+    padding: .8rem 0;
+}
+
+article h3 {
+    margin: 0;
+    line-height: 1.4;
+}
+
+article p {
+    margin: 0;
+    color: var(--mute);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.side {
+    text-align: right;
+}
+
+details {
+    flex-basis: 100%;
+}

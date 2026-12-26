@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audition Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <svg class="sunflower" viewBox="0 0 80 80" aria-hidden="true">
+            <defs>
+                <ellipse id="petal" cx="40" cy="17" rx="6" ry="15"/>
+            </defs>
+            <use href="#petal"/>
+            <use href="#petal" transform="rotate(30 40 40)"/>
+            <use href="#petal" transform="rotate(60 40 40)"/>
+            <use href="#petal" transform="rotate(90 40 40)"/>
+            <use href="#petal" transform="rotate(120 40 40)"/>
+            <use href="#petal" transform="rotate(150 40 40)"/>
+            <use href="#petal" transform="rotate(180 40 40)"/>
+            <use href="#petal" transform="rotate(210 40 40)"/>
+            <use href="#petal" transform="rotate(240 40 40)"/>
+            <use href="#petal" transform="rotate(270 40 40)"/>
+            <use href="#petal" transform="rotate(300 40 40)"/>
+            <use href="#petal" transform="rotate(330 40 40)"/>
+            <circle class="center" cx="40" cy="40" r="15"/>
+            <circle cx="40" cy="40" r="9" stroke-dasharray="2 3"/>
+        </svg>        
+        <h1>Audition tracker</h1>
+    </header>
+
+    <nav>
+        <button data-view="up">Upcoming</button>
+        <button data-view="log">Audition log</button>
+        <button data-view="add">Add audition</button>
+    </nav>
+
+    <main id="app"></main>
+    <button id="export">Download backup</button>
+    <button id="import">Restore backup</button>
+    <input type="file" id="file" accept=".json" hidden>
+    <button id="pdf">Save as PDF</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
