@@ -102,7 +102,7 @@ function buildList() {
         return `<article data-id="${a.id}">
         <div>
             <h3>${a.show}</h3>
-            <p>${a.company}</p><
+            <p>${a.company}</p>
         </div>
         <div class="side">
             <p>${when}</p>
